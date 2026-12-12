@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "infastojer4-tech"
+    "username": "infastojer4-tech",
+    "email": "infastojer4@gmail.com"
   },
   "records": {
     "TXT": "v=DMARC1; p=none; rua=mailto:dmarc@reports.mailtrap.io; ruf=mailto:dmarc@reports.mailtrap.io; rf=afrf; pct=100"
