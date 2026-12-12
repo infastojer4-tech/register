@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "infastojer4-tech"
+    "username": "infastojer4-tech",
+    "email": "infastojer4@gmail.com"
   },
   "records": {
     "CNAME": "rwmt1.dkim.smtp.mailtrap.live"
